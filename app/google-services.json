@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "990007636865",
+    "firebase_url": "https://minprojet-af186-default-rtdb.firebaseio.com",
+    "project_id": "minprojet-af186",
+    "storage_bucket": "minprojet-af186.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990007636865:android:a29c07584ddcf33d8a6e80",
+        "android_client_info": {
+          "package_name": "com.shopease.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuHrFzH-eA9p1QEmN8Uw1pmdbe7RYjS9w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

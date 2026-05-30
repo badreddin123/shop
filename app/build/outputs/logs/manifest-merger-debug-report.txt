@@ -1,0 +1,1155 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:2:1-45:12
+INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:2:1-45:12
+MERGED from [androidx.databinding:databinding-adapters:8.5.0] /Users/vilos/.gradle/caches/transforms-4/53b075ad3fc4f54211d9aa0df229bf4f/transformed/databinding-adapters-8.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:databinding-ktx:8.5.0] /Users/vilos/.gradle/caches/transforms-4/0a862d8c9d74c693b95b2c9c8ba0f269/transformed/databinding-ktx-8.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:databinding-runtime:8.5.0] /Users/vilos/.gradle/caches/transforms-4/0da686863b969f3f19fc279ce0e4e4cc/transformed/databinding-runtime-8.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:viewbinding:8.5.0] /Users/vilos/.gradle/caches/transforms-4/c7aaa17ec6c65908a3aff43d277f21c5/transformed/viewbinding-8.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.denzcoskun:ImageSlideshow:0.1.2] /Users/vilos/.gradle/caches/transforms-4/780bc659c31a704213893b6d8f4ffda2/transformed/ImageSlideshow-0.1.2/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] /Users/vilos/.gradle/caches/transforms-4/751abec87c36d9142a8ab0e4baede8ad/transformed/navigation-common-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/694ef7ff373d5e1b9ef820f7de8429f1/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /Users/vilos/.gradle/caches/transforms-4/766c9a616c7d5a854bdd477cf28c5b21/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-dynamic-features-runtime:2.7.7] /Users/vilos/.gradle/caches/transforms-4/047bfb1dd368216d451349da89fd1843/transformed/navigation-dynamic-features-runtime-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/82226afd2aa6d591e99b115f5a57a066/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] /Users/vilos/.gradle/caches/transforms-4/da90bf5b97a794e2362e69ae1a4fb528/transformed/navigation-fragment-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-dynamic-features-fragment:2.7.7] /Users/vilos/.gradle/caches/transforms-4/91ebb851df2d1fba861f2dbc23f745ea/transformed/navigation-dynamic-features-fragment-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/aa6049982aed9d3b58b6cab1afbeaae4/transformed/navigation-fragment-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/826da65a31f4ecaa037379d93cdba8de/transformed/navigation-ui-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.7.7] /Users/vilos/.gradle/caches/transforms-4/7c2f55c46a4c7f1b93397c336e73507b/transformed/navigation-ui-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/vilos/.gradle/caches/transforms-4/8bad112f51e2c547942b4a3bd59fdbb0/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/vilos/.gradle/caches/transforms-4/f239d935136f943930d1ccf007c0fdf0/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [com.airbnb.android:lottie:6.4.0] /Users/vilos/.gradle/caches/transforms-4/96ab3a957e87fbc045b5200fa40e139c/transformed/lottie-6.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/vilos/.gradle/caches/transforms-4/1fc1ff2b25d05e3ba3caabc4af429476/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/vilos/.gradle/caches/transforms-4/229bce18503cb6a32991547363674d51/transformed/preference-ktx-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.preference:preference:1.2.1] /Users/vilos/.gradle/caches/transforms-4/ee9420d7b7242349c315caf50bb11f30/transformed/preference-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/vilos/.gradle/caches/transforms-4/748a3f577aad987c9c7eeaa7e8905073/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/vilos/.gradle/caches/transforms-4/842d934f07525a97bc968167b5d83e4f/transformed/glide-4.16.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:17:1-75:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/vilos/.gradle/caches/transforms-4/3d9206398ba4af2b25a929cc09708332/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vilos/.gradle/caches/transforms-4/e6f55d6b03edba7c1b00d7127143d4ad/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:17:1-66:12
+MERGED from [com.google.firebase:firebase-analytics:23.2.0] /Users/vilos/.gradle/caches/transforms-4/95dba7b9ead0ba2c7ec0fda27d3c0ee2/transformed/firebase-analytics-23.2.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:17:1-46:12
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:17:1-39:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.2.0] /Users/vilos/.gradle/caches/transforms-4/85716d282b5d0c7eecec27606ded62bf/transformed/play-services-measurement-sdk-23.2.0/AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/157b8851d70fe2ce9472acdb6c8c0d02/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/vilos/.gradle/caches/transforms-4/38f2f9d9c1bc934b4489cfe4a8153c41/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/vilos/.gradle/caches/transforms-4/9d870498e1603d6a029599354a94afbd/transformed/integrity-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:15:1-39:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/vilos/.gradle/caches/transforms-4/5626527a7562d0adf4174e6c05fd76d4/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/vilos/.gradle/caches/transforms-4/0539c6386c40143aa90ac4e5222aff98/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:15:1-34:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/d2312fc70fafbde71981d2d85756429c/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/vilos/.gradle/caches/transforms-4/e8ac1eec8717625c8ecaded0ea18e702/transformed/play-services-fido-20.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /Users/vilos/.gradle/caches/transforms-4/196d83bab8a3f264e7a91350a87491e3/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/a32fc46f00951e2096c87db8d2c0e52c/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:2:1-13:12
+MERGED from [com.google.android.play:feature-delivery:2.0.1] /Users/vilos/.gradle/caches/transforms-4/c3afec654528b0112841acdf243d3d7a/transformed/feature-delivery-2.0.1/AndroidManifest.xml:2:1-14:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/vilos/.gradle/caches/transforms-4/4c95b754e6fb50edc1a260994d55ccb5/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vilos/.gradle/caches/transforms-4/416a7a4ea18ded7a6945faf7f1580e16/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vilos/.gradle/caches/transforms-4/81b65e1b65d2c853e8346448edfcd40f/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vilos/.gradle/caches/transforms-4/c78f3a2f83ce66476f0081d877f92ddf/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vilos/.gradle/caches/transforms-4/848fa3b81067d7db5cf214d45fd6c64a/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/6a73e1bb51a84b3b6eae8438bf48a5a3/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/vilos/.gradle/caches/transforms-4/80df6943fc4b86d8182cf712681adc6c/transformed/lifecycle-service-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/vilos/.gradle/caches/transforms-4/2f96210488a71f4565b8cf0af6c6e9ee/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vilos/.gradle/caches/transforms-4/33f58a27c506e02451fc29030b00b9f2/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vilos/.gradle/caches/transforms-4/ac28d067c10a57fb4242d6f3d0f24338/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/vilos/.gradle/caches/transforms-4/a16e6d75ab49b954f5b3aa3691a197dc/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/vilos/.gradle/caches/transforms-4/fda977384437284964068dcd3f67328c/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vilos/.gradle/caches/transforms-4/dfd25a34c38f2db94c675a63545bca77/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vilos/.gradle/caches/transforms-4/c9528c99f7f9d5aa78f25edce7e79d21/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vilos/.gradle/caches/transforms-4/a0110100fbac3467ab74519f4c75af5f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] /Users/vilos/.gradle/caches/transforms-4/5ade442e58c27774809582fe8544e0bf/transformed/browser-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/vilos/.gradle/caches/transforms-4/b196aec798f7f4e2c320bd787ac8d9f6/transformed/play-services-stats-17.0.2/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vilos/.gradle/caches/transforms-4/4bce1df0410e09a8bee6d8ea4f3ea217/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/vilos/.gradle/caches/transforms-4/a8343dc9cd929e5608ec1ed71316343c/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vilos/.gradle/caches/transforms-4/186429925536f42f1eed2d0983671573/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/vilos/.gradle/caches/transforms-4/9bc55735cc722c732f36bf868f72d2e1/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vilos/.gradle/caches/transforms-4/41888f5e9e46465f920da0d86a5e8d18/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/8f8928b3c5b6c33c74d244c5e8134592/transformed/ads-adservices-java-1.1.0-beta11/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/26e89e6e06e29693fd3792846b350ee3/transformed/ads-adservices-1.1.0-beta11/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/vilos/.gradle/caches/transforms-4/f181126d5b3ba897c3957eebb07bc4ac/transformed/core-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vilos/.gradle/caches/transforms-4/5e781eb670723aed6a5dc8044d6bf644/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vilos/.gradle/caches/transforms-4/836aeed2525628e88c66912097fae065/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/6eb0114fc54d8d2fd05880d9f7835da0/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/f3b3c890636f5747b31ac36773124fb0/transformed/datastore-preferences-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/e0822ee041ec041e308cbf02be5a6879/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/de49b97cf1a210dc49a17d2a1486e5d1/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vilos/.gradle/caches/transforms-4/34cf3b6f32b47a22dfa0995677fba84c/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.3.0] /Users/vilos/.gradle/caches/transforms-4/90506e282844072a7c888f72524f5090/transformed/firebase-installations-interop-17.3.0/AndroidManifest.xml:15:1-19:12
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/vilos/.gradle/caches/transforms-4/497b50d3644f6763c5cd540a5e4d215a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/vilos/.gradle/caches/transforms-4/4d1fef1813538bcf7c52ecf9f1d1f82c/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/vilos/.gradle/caches/transforms-4/8b8fa72503516bf3d41ee323a3019aa7/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] /Users/vilos/.gradle/caches/transforms-4/318782444af201a72f9ccdeb2d9a031f/transformed/play-services-measurement-base-23.2.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/vilos/.gradle/caches/transforms-4/fab62d5f86ddc6bb030bf6512d4ce45a/transformed/play-services-basement-18.9.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/vilos/.gradle/caches/transforms-4/48abde6707c87f4462e8eac580b9c8f9/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/vilos/.gradle/caches/transforms-4/b3226f030f205e86370433c78e8f78c5/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vilos/.gradle/caches/transforms-4/828efd8b91409ad278b39870fd391e06/transformed/activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/vilos/.gradle/caches/transforms-4/a13bdcc9e7a6519f6203f9b18352291d/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vilos/.gradle/caches/transforms-4/b7deba34bb3e5ba3d12bdd58e36e44d5/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/39041ff36410c851cbbb400d6730db4b/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/233410f0946b1c441df1c7aa21518a40/transformed/lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/8f9be48383a842aff9b3cfa25e04bb6d/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:2:1-14:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/vilos/.gradle/caches/transforms-4/cc9d345967de1c100119f4fdc547ff6d/transformed/googleid-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vilos/.gradle/caches/transforms-4/430a3ca1d5b615a5e78c5ad4be79dd92/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vilos/.gradle/caches/transforms-4/d4855e62457866c97b5850f1f0b6fb06/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/vilos/.gradle/caches/transforms-4/8da5468b66468fce29c94cb56a2627ee/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.shimmer:shimmer:0.5.0] /Users/vilos/.gradle/caches/transforms-4/da2989b026e86381ade3b14e8560ca14/transformed/shimmer-0.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vilos/.gradle/caches/transforms-4/c4bca3304d4ccdbbc0b3ed8fce5fe4ed/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vilos/.gradle/caches/transforms-4/1a2e740eab9db0ffb8ec1158116112a8/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vilos/.gradle/caches/transforms-4/346a5842928a62fe1a7c9b3025bfd5f2/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vilos/.gradle/caches/transforms-4/f4aebb1ce1ddaebaace2571b5fdeebdf/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] /Users/vilos/.gradle/caches/transforms-4/209bc7bbed1732194f6aeca8912b480d/transformed/gifdecoder-4.16.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/vilos/.gradle/caches/transforms-4/bf11e3db6bd57330df4ea7543ce14ccd/transformed/exifinterface-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vilos/.gradle/caches/transforms-4/1943a19006d8057b26f56459ee4f402c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vilos/.gradle/caches/transforms-4/146d799222ad7b6c989aa1e2cfd1d9c8/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vilos/.gradle/caches/transforms-4/b16bc506d696eb9f9458439e88acfaee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vilos/.gradle/caches/transforms-4/1136316001939fa639bf0bf2eb720065/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:19.0.0] /Users/vilos/.gradle/caches/transforms-4/a6a9b1174bbf8de6f887934bda6cec41/transformed/firebase-components-19.0.0/AndroidManifest.xml:15:1-20:12
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:15:1-31:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:15:1-37:12
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /Users/vilos/.gradle/caches/transforms-4/cfa87666af61301b820b98db136230d9/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /Users/vilos/.gradle/caches/transforms-4/e307a4d8d1f66cc528e277409461f35a/transformed/transport-api-3.1.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vilos/.gradle/caches/transforms-4/2ff5ee78485cc79d51aa2842e7e6cd5a/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/vilos/.gradle/caches/transforms-4/130780309480dd3db9db5f6c7d06de0e/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [io.grpc:grpc-android:1.62.2] /Users/vilos/.gradle/caches/transforms-4/661eab06b6ee0f44b0f5caf191ba8ca4/transformed/grpc-android-1.62.2/AndroidManifest.xml:2:1-9:12
+MERGED from [de.hdodenhof:circleimageview:3.1.0] /Users/vilos/.gradle/caches/transforms-4/ae1949720e3894346f2268bebf492cdb/transformed/circleimageview-3.1.0/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] /Users/vilos/.gradle/caches/transforms-4/c4887f968ea097382373f7644bfe32f4/transformed/protolite-well-known-types-18.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.android.support:exifinterface:27.1.0] /Users/vilos/.gradle/caches/transforms-4/cdb8a6662a583d3c5333ab046fc278c9/transformed/exifinterface-27.1.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:5:5-67
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:25:5-67
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:6:5-79
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:22:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] /Users/vilos/.gradle/caches/transforms-4/661eab06b6ee0f44b0f5caf191ba8ca4/transformed/grpc-android-1.62.2/AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] /Users/vilos/.gradle/caches/transforms-4/661eab06b6ee0f44b0f5caf191ba8ca4/transformed/grpc-android-1.62.2/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:6:22-76
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:7:5-77
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:23:5-77
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:23:5-77
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:7:22-74
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:8:5-66
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:8:22-63
+application
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:10:5-44:19
+INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:10:5-44:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/vilos/.gradle/caches/transforms-4/8bad112f51e2c547942b4a3bd59fdbb0/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/vilos/.gradle/caches/transforms-4/8bad112f51e2c547942b4a3bd59fdbb0/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/vilos/.gradle/caches/transforms-4/f239d935136f943930d1ccf007c0fdf0/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/vilos/.gradle/caches/transforms-4/f239d935136f943930d1ccf007c0fdf0/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [com.airbnb.android:lottie:6.4.0] /Users/vilos/.gradle/caches/transforms-4/96ab3a957e87fbc045b5200fa40e139c/transformed/lottie-6.4.0/AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.4.0] /Users/vilos/.gradle/caches/transforms-4/96ab3a957e87fbc045b5200fa40e139c/transformed/lottie-6.4.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:28:5-64:19
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:28:5-64:19
+MERGED from [com.google.firebase:firebase-analytics:23.2.0] /Users/vilos/.gradle/caches/transforms-4/95dba7b9ead0ba2c7ec0fda27d3c0ee2/transformed/firebase-analytics-23.2.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:23.2.0] /Users/vilos/.gradle/caches/transforms-4/95dba7b9ead0ba2c7ec0fda27d3c0ee2/transformed/firebase-analytics-23.2.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:29:5-37:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:29:5-37:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.2.0] /Users/vilos/.gradle/caches/transforms-4/85716d282b5d0c7eecec27606ded62bf/transformed/play-services-measurement-sdk-23.2.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.2.0] /Users/vilos/.gradle/caches/transforms-4/85716d282b5d0c7eecec27606ded62bf/transformed/play-services-measurement-sdk-23.2.0/AndroidManifest.xml:22:5-23:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/vilos/.gradle/caches/transforms-4/9d870498e1603d6a029599354a94afbd/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/vilos/.gradle/caches/transforms-4/9d870498e1603d6a029599354a94afbd/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:26:5-37:19
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:26:5-37:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/vilos/.gradle/caches/transforms-4/5626527a7562d0adf4174e6c05fd76d4/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/vilos/.gradle/caches/transforms-4/5626527a7562d0adf4174e6c05fd76d4/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/d2312fc70fafbde71981d2d85756429c/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/d2312fc70fafbde71981d2d85756429c/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/vilos/.gradle/caches/transforms-4/e8ac1eec8717625c8ecaded0ea18e702/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/vilos/.gradle/caches/transforms-4/e8ac1eec8717625c8ecaded0ea18e702/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/a32fc46f00951e2096c87db8d2c0e52c/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/a32fc46f00951e2096c87db8d2c0e52c/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.play:feature-delivery:2.0.1] /Users/vilos/.gradle/caches/transforms-4/c3afec654528b0112841acdf243d3d7a/transformed/feature-delivery-2.0.1/AndroidManifest.xml:11:5-12:19
+MERGED from [com.google.android.play:feature-delivery:2.0.1] /Users/vilos/.gradle/caches/transforms-4/c3afec654528b0112841acdf243d3d7a/transformed/feature-delivery-2.0.1/AndroidManifest.xml:11:5-12:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/vilos/.gradle/caches/transforms-4/b196aec798f7f4e2c320bd787ac8d9f6/transformed/play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/vilos/.gradle/caches/transforms-4/b196aec798f7f4e2c320bd787ac8d9f6/transformed/play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/26e89e6e06e29693fd3792846b350ee3/transformed/ads-adservices-1.1.0-beta11/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/26e89e6e06e29693fd3792846b350ee3/transformed/ads-adservices-1.1.0-beta11/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/vilos/.gradle/caches/transforms-4/497b50d3644f6763c5cd540a5e4d215a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/vilos/.gradle/caches/transforms-4/497b50d3644f6763c5cd540a5e4d215a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/vilos/.gradle/caches/transforms-4/4d1fef1813538bcf7c52ecf9f1d1f82c/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/vilos/.gradle/caches/transforms-4/4d1fef1813538bcf7c52ecf9f1d1f82c/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/vilos/.gradle/caches/transforms-4/8b8fa72503516bf3d41ee323a3019aa7/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/vilos/.gradle/caches/transforms-4/8b8fa72503516bf3d41ee323a3019aa7/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] /Users/vilos/.gradle/caches/transforms-4/318782444af201a72f9ccdeb2d9a031f/transformed/play-services-measurement-base-23.2.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] /Users/vilos/.gradle/caches/transforms-4/318782444af201a72f9ccdeb2d9a031f/transformed/play-services-measurement-base-23.2.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/vilos/.gradle/caches/transforms-4/fab62d5f86ddc6bb030bf6512d4ce45a/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/vilos/.gradle/caches/transforms-4/fab62d5f86ddc6bb030bf6512d4ce45a/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:7:5-12:19
+MERGED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:7:5-12:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vilos/.gradle/caches/transforms-4/1943a19006d8057b26f56459ee4f402c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vilos/.gradle/caches/transforms-4/1943a19006d8057b26f56459ee4f402c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vilos/.gradle/caches/transforms-4/b16bc506d696eb9f9458439e88acfaee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vilos/.gradle/caches/transforms-4/b16bc506d696eb9f9458439e88acfaee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:25:5-39:19
+MERGED from [de.hdodenhof:circleimageview:3.1.0] /Users/vilos/.gradle/caches/transforms-4/ae1949720e3894346f2268bebf492cdb/transformed/circleimageview-3.1.0/AndroidManifest.xml:9:5-20
+MERGED from [de.hdodenhof:circleimageview:3.1.0] /Users/vilos/.gradle/caches/transforms-4/ae1949720e3894346f2268bebf492cdb/transformed/circleimageview-3.1.0/AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:18:9-35
+	android:label
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:16:9-41
+	android:fullBackupContent
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:14:9-54
+	android:roundIcon
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:17:9-54
+	tools:targetApi
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:21:9-29
+	android:icon
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:15:9-43
+	android:allowBackup
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:12:9-35
+	android:theme
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:19:9-46
+	android:dataExtractionRules
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:13:9-65
+	android:usesCleartextTraffic
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:20:9-44
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:11:9-36
+activity#com.shopease.app.ui.MainActivity
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:23:9-31:20
+	android:exported
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:26:13-50
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:24:13-44
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:27:13-30:29
+action#android.intent.action.MAIN
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:28:17-69
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:28:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:29:17-77
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:29:27-74
+service#com.shopease.app.utils.FCMService
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:33:9-39:19
+	android:exported
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:35:13-37
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:34:13-45
+intent-filter#action:name:com.google.firebase.MESSAGING_EVENT
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:36:13-38:29
+action#com.google.firebase.MESSAGING_EVENT
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:37:17-78
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:37:25-75
+meta-data#com.google.firebase.messaging.default_notification_channel_id
+ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:41:9-43:71
+	android:value
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:43:13-68
+	android:name
+		ADDED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml:42:13-89
+uses-sdk
+INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml
+INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:databinding-adapters:8.5.0] /Users/vilos/.gradle/caches/transforms-4/53b075ad3fc4f54211d9aa0df229bf4f/transformed/databinding-adapters-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-adapters:8.5.0] /Users/vilos/.gradle/caches/transforms-4/53b075ad3fc4f54211d9aa0df229bf4f/transformed/databinding-adapters-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-ktx:8.5.0] /Users/vilos/.gradle/caches/transforms-4/0a862d8c9d74c693b95b2c9c8ba0f269/transformed/databinding-ktx-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-ktx:8.5.0] /Users/vilos/.gradle/caches/transforms-4/0a862d8c9d74c693b95b2c9c8ba0f269/transformed/databinding-ktx-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-runtime:8.5.0] /Users/vilos/.gradle/caches/transforms-4/0da686863b969f3f19fc279ce0e4e4cc/transformed/databinding-runtime-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-runtime:8.5.0] /Users/vilos/.gradle/caches/transforms-4/0da686863b969f3f19fc279ce0e4e4cc/transformed/databinding-runtime-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.0] /Users/vilos/.gradle/caches/transforms-4/c7aaa17ec6c65908a3aff43d277f21c5/transformed/viewbinding-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.0] /Users/vilos/.gradle/caches/transforms-4/c7aaa17ec6c65908a3aff43d277f21c5/transformed/viewbinding-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.github.denzcoskun:ImageSlideshow:0.1.2] /Users/vilos/.gradle/caches/transforms-4/780bc659c31a704213893b6d8f4ffda2/transformed/ImageSlideshow-0.1.2/AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.denzcoskun:ImageSlideshow:0.1.2] /Users/vilos/.gradle/caches/transforms-4/780bc659c31a704213893b6d8f4ffda2/transformed/ImageSlideshow-0.1.2/AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.navigation:navigation-common:2.7.7] /Users/vilos/.gradle/caches/transforms-4/751abec87c36d9142a8ab0e4baede8ad/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] /Users/vilos/.gradle/caches/transforms-4/751abec87c36d9142a8ab0e4baede8ad/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/694ef7ff373d5e1b9ef820f7de8429f1/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/694ef7ff373d5e1b9ef820f7de8429f1/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /Users/vilos/.gradle/caches/transforms-4/766c9a616c7d5a854bdd477cf28c5b21/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /Users/vilos/.gradle/caches/transforms-4/766c9a616c7d5a854bdd477cf28c5b21/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-dynamic-features-runtime:2.7.7] /Users/vilos/.gradle/caches/transforms-4/047bfb1dd368216d451349da89fd1843/transformed/navigation-dynamic-features-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-dynamic-features-runtime:2.7.7] /Users/vilos/.gradle/caches/transforms-4/047bfb1dd368216d451349da89fd1843/transformed/navigation-dynamic-features-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/82226afd2aa6d591e99b115f5a57a066/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/82226afd2aa6d591e99b115f5a57a066/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] /Users/vilos/.gradle/caches/transforms-4/da90bf5b97a794e2362e69ae1a4fb528/transformed/navigation-fragment-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] /Users/vilos/.gradle/caches/transforms-4/da90bf5b97a794e2362e69ae1a4fb528/transformed/navigation-fragment-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-dynamic-features-fragment:2.7.7] /Users/vilos/.gradle/caches/transforms-4/91ebb851df2d1fba861f2dbc23f745ea/transformed/navigation-dynamic-features-fragment-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-dynamic-features-fragment:2.7.7] /Users/vilos/.gradle/caches/transforms-4/91ebb851df2d1fba861f2dbc23f745ea/transformed/navigation-dynamic-features-fragment-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/aa6049982aed9d3b58b6cab1afbeaae4/transformed/navigation-fragment-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/aa6049982aed9d3b58b6cab1afbeaae4/transformed/navigation-fragment-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/826da65a31f4ecaa037379d93cdba8de/transformed/navigation-ui-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] /Users/vilos/.gradle/caches/transforms-4/826da65a31f4ecaa037379d93cdba8de/transformed/navigation-ui-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] /Users/vilos/.gradle/caches/transforms-4/7c2f55c46a4c7f1b93397c336e73507b/transformed/navigation-ui-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] /Users/vilos/.gradle/caches/transforms-4/7c2f55c46a4c7f1b93397c336e73507b/transformed/navigation-ui-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/vilos/.gradle/caches/transforms-4/8bad112f51e2c547942b4a3bd59fdbb0/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/vilos/.gradle/caches/transforms-4/8bad112f51e2c547942b4a3bd59fdbb0/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/vilos/.gradle/caches/transforms-4/f239d935136f943930d1ccf007c0fdf0/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/vilos/.gradle/caches/transforms-4/f239d935136f943930d1ccf007c0fdf0/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [com.airbnb.android:lottie:6.4.0] /Users/vilos/.gradle/caches/transforms-4/96ab3a957e87fbc045b5200fa40e139c/transformed/lottie-6.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.4.0] /Users/vilos/.gradle/caches/transforms-4/96ab3a957e87fbc045b5200fa40e139c/transformed/lottie-6.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/vilos/.gradle/caches/transforms-4/1fc1ff2b25d05e3ba3caabc4af429476/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/vilos/.gradle/caches/transforms-4/1fc1ff2b25d05e3ba3caabc4af429476/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/vilos/.gradle/caches/transforms-4/229bce18503cb6a32991547363674d51/transformed/preference-ktx-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference-ktx:1.2.1] /Users/vilos/.gradle/caches/transforms-4/229bce18503cb6a32991547363674d51/transformed/preference-ktx-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/vilos/.gradle/caches/transforms-4/ee9420d7b7242349c315caf50bb11f30/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/vilos/.gradle/caches/transforms-4/ee9420d7b7242349c315caf50bb11f30/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/vilos/.gradle/caches/transforms-4/748a3f577aad987c9c7eeaa7e8905073/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/vilos/.gradle/caches/transforms-4/748a3f577aad987c9c7eeaa7e8905073/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/vilos/.gradle/caches/transforms-4/842d934f07525a97bc968167b5d83e4f/transformed/glide-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/vilos/.gradle/caches/transforms-4/842d934f07525a97bc968167b5d83e4f/transformed/glide-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:21:5-23:151
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/vilos/.gradle/caches/transforms-4/3d9206398ba4af2b25a929cc09708332/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/vilos/.gradle/caches/transforms-4/3d9206398ba4af2b25a929cc09708332/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vilos/.gradle/caches/transforms-4/e6f55d6b03edba7c1b00d7127143d4ad/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vilos/.gradle/caches/transforms-4/e6f55d6b03edba7c1b00d7127143d4ad/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-analytics:23.2.0] /Users/vilos/.gradle/caches/transforms-4/95dba7b9ead0ba2c7ec0fda27d3c0ee2/transformed/firebase-analytics-23.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:23.2.0] /Users/vilos/.gradle/caches/transforms-4/95dba7b9ead0ba2c7ec0fda27d3c0ee2/transformed/firebase-analytics-23.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.2.0] /Users/vilos/.gradle/caches/transforms-4/85716d282b5d0c7eecec27606ded62bf/transformed/play-services-measurement-sdk-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.2.0] /Users/vilos/.gradle/caches/transforms-4/85716d282b5d0c7eecec27606ded62bf/transformed/play-services-measurement-sdk-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/157b8851d70fe2ce9472acdb6c8c0d02/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/157b8851d70fe2ce9472acdb6c8c0d02/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/vilos/.gradle/caches/transforms-4/38f2f9d9c1bc934b4489cfe4a8153c41/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/vilos/.gradle/caches/transforms-4/38f2f9d9c1bc934b4489cfe4a8153c41/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/vilos/.gradle/caches/transforms-4/9d870498e1603d6a029599354a94afbd/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/vilos/.gradle/caches/transforms-4/9d870498e1603d6a029599354a94afbd/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/vilos/.gradle/caches/transforms-4/5626527a7562d0adf4174e6c05fd76d4/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/vilos/.gradle/caches/transforms-4/5626527a7562d0adf4174e6c05fd76d4/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/vilos/.gradle/caches/transforms-4/0539c6386c40143aa90ac4e5222aff98/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/vilos/.gradle/caches/transforms-4/0539c6386c40143aa90ac4e5222aff98/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/d2312fc70fafbde71981d2d85756429c/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/d2312fc70fafbde71981d2d85756429c/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/vilos/.gradle/caches/transforms-4/e8ac1eec8717625c8ecaded0ea18e702/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/vilos/.gradle/caches/transforms-4/e8ac1eec8717625c8ecaded0ea18e702/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /Users/vilos/.gradle/caches/transforms-4/196d83bab8a3f264e7a91350a87491e3/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /Users/vilos/.gradle/caches/transforms-4/196d83bab8a3f264e7a91350a87491e3/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/a32fc46f00951e2096c87db8d2c0e52c/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/vilos/.gradle/caches/transforms-4/a32fc46f00951e2096c87db8d2c0e52c/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:feature-delivery:2.0.1] /Users/vilos/.gradle/caches/transforms-4/c3afec654528b0112841acdf243d3d7a/transformed/feature-delivery-2.0.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:feature-delivery:2.0.1] /Users/vilos/.gradle/caches/transforms-4/c3afec654528b0112841acdf243d3d7a/transformed/feature-delivery-2.0.1/AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/vilos/.gradle/caches/transforms-4/4c95b754e6fb50edc1a260994d55ccb5/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/vilos/.gradle/caches/transforms-4/4c95b754e6fb50edc1a260994d55ccb5/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vilos/.gradle/caches/transforms-4/416a7a4ea18ded7a6945faf7f1580e16/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/vilos/.gradle/caches/transforms-4/416a7a4ea18ded7a6945faf7f1580e16/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vilos/.gradle/caches/transforms-4/81b65e1b65d2c853e8346448edfcd40f/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/vilos/.gradle/caches/transforms-4/81b65e1b65d2c853e8346448edfcd40f/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vilos/.gradle/caches/transforms-4/c78f3a2f83ce66476f0081d877f92ddf/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/vilos/.gradle/caches/transforms-4/c78f3a2f83ce66476f0081d877f92ddf/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vilos/.gradle/caches/transforms-4/848fa3b81067d7db5cf214d45fd6c64a/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vilos/.gradle/caches/transforms-4/848fa3b81067d7db5cf214d45fd6c64a/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/6a73e1bb51a84b3b6eae8438bf48a5a3/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/6a73e1bb51a84b3b6eae8438bf48a5a3/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/vilos/.gradle/caches/transforms-4/80df6943fc4b86d8182cf712681adc6c/transformed/lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /Users/vilos/.gradle/caches/transforms-4/80df6943fc4b86d8182cf712681adc6c/transformed/lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/vilos/.gradle/caches/transforms-4/2f96210488a71f4565b8cf0af6c6e9ee/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/vilos/.gradle/caches/transforms-4/2f96210488a71f4565b8cf0af6c6e9ee/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vilos/.gradle/caches/transforms-4/33f58a27c506e02451fc29030b00b9f2/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vilos/.gradle/caches/transforms-4/33f58a27c506e02451fc29030b00b9f2/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vilos/.gradle/caches/transforms-4/ac28d067c10a57fb4242d6f3d0f24338/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vilos/.gradle/caches/transforms-4/ac28d067c10a57fb4242d6f3d0f24338/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/vilos/.gradle/caches/transforms-4/a16e6d75ab49b954f5b3aa3691a197dc/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/vilos/.gradle/caches/transforms-4/a16e6d75ab49b954f5b3aa3691a197dc/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/vilos/.gradle/caches/transforms-4/fda977384437284964068dcd3f67328c/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/vilos/.gradle/caches/transforms-4/fda977384437284964068dcd3f67328c/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vilos/.gradle/caches/transforms-4/dfd25a34c38f2db94c675a63545bca77/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vilos/.gradle/caches/transforms-4/dfd25a34c38f2db94c675a63545bca77/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vilos/.gradle/caches/transforms-4/c9528c99f7f9d5aa78f25edce7e79d21/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vilos/.gradle/caches/transforms-4/c9528c99f7f9d5aa78f25edce7e79d21/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vilos/.gradle/caches/transforms-4/a0110100fbac3467ab74519f4c75af5f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vilos/.gradle/caches/transforms-4/a0110100fbac3467ab74519f4c75af5f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /Users/vilos/.gradle/caches/transforms-4/5ade442e58c27774809582fe8544e0bf/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /Users/vilos/.gradle/caches/transforms-4/5ade442e58c27774809582fe8544e0bf/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/vilos/.gradle/caches/transforms-4/b196aec798f7f4e2c320bd787ac8d9f6/transformed/play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/vilos/.gradle/caches/transforms-4/b196aec798f7f4e2c320bd787ac8d9f6/transformed/play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vilos/.gradle/caches/transforms-4/4bce1df0410e09a8bee6d8ea4f3ea217/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vilos/.gradle/caches/transforms-4/4bce1df0410e09a8bee6d8ea4f3ea217/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/vilos/.gradle/caches/transforms-4/a8343dc9cd929e5608ec1ed71316343c/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/vilos/.gradle/caches/transforms-4/a8343dc9cd929e5608ec1ed71316343c/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vilos/.gradle/caches/transforms-4/186429925536f42f1eed2d0983671573/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vilos/.gradle/caches/transforms-4/186429925536f42f1eed2d0983671573/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/vilos/.gradle/caches/transforms-4/9bc55735cc722c732f36bf868f72d2e1/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/vilos/.gradle/caches/transforms-4/9bc55735cc722c732f36bf868f72d2e1/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vilos/.gradle/caches/transforms-4/41888f5e9e46465f920da0d86a5e8d18/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/vilos/.gradle/caches/transforms-4/41888f5e9e46465f920da0d86a5e8d18/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/8f8928b3c5b6c33c74d244c5e8134592/transformed/ads-adservices-java-1.1.0-beta11/AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/8f8928b3c5b6c33c74d244c5e8134592/transformed/ads-adservices-java-1.1.0-beta11/AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/26e89e6e06e29693fd3792846b350ee3/transformed/ads-adservices-1.1.0-beta11/AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/26e89e6e06e29693fd3792846b350ee3/transformed/ads-adservices-1.1.0-beta11/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/vilos/.gradle/caches/transforms-4/f181126d5b3ba897c3957eebb07bc4ac/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/vilos/.gradle/caches/transforms-4/f181126d5b3ba897c3957eebb07bc4ac/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vilos/.gradle/caches/transforms-4/5e781eb670723aed6a5dc8044d6bf644/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/vilos/.gradle/caches/transforms-4/5e781eb670723aed6a5dc8044d6bf644/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vilos/.gradle/caches/transforms-4/836aeed2525628e88c66912097fae065/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/vilos/.gradle/caches/transforms-4/836aeed2525628e88c66912097fae065/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/6eb0114fc54d8d2fd05880d9f7835da0/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/6eb0114fc54d8d2fd05880d9f7835da0/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/f3b3c890636f5747b31ac36773124fb0/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/f3b3c890636f5747b31ac36773124fb0/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/e0822ee041ec041e308cbf02be5a6879/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/e0822ee041ec041e308cbf02be5a6879/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/de49b97cf1a210dc49a17d2a1486e5d1/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/vilos/.gradle/caches/transforms-4/de49b97cf1a210dc49a17d2a1486e5d1/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vilos/.gradle/caches/transforms-4/34cf3b6f32b47a22dfa0995677fba84c/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/vilos/.gradle/caches/transforms-4/34cf3b6f32b47a22dfa0995677fba84c/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.3.0] /Users/vilos/.gradle/caches/transforms-4/90506e282844072a7c888f72524f5090/transformed/firebase-installations-interop-17.3.0/AndroidManifest.xml:17:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.3.0] /Users/vilos/.gradle/caches/transforms-4/90506e282844072a7c888f72524f5090/transformed/firebase-installations-interop-17.3.0/AndroidManifest.xml:17:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/vilos/.gradle/caches/transforms-4/497b50d3644f6763c5cd540a5e4d215a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/vilos/.gradle/caches/transforms-4/497b50d3644f6763c5cd540a5e4d215a/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/vilos/.gradle/caches/transforms-4/4d1fef1813538bcf7c52ecf9f1d1f82c/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/vilos/.gradle/caches/transforms-4/4d1fef1813538bcf7c52ecf9f1d1f82c/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/vilos/.gradle/caches/transforms-4/8b8fa72503516bf3d41ee323a3019aa7/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/vilos/.gradle/caches/transforms-4/8b8fa72503516bf3d41ee323a3019aa7/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] /Users/vilos/.gradle/caches/transforms-4/318782444af201a72f9ccdeb2d9a031f/transformed/play-services-measurement-base-23.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:23.2.0] /Users/vilos/.gradle/caches/transforms-4/318782444af201a72f9ccdeb2d9a031f/transformed/play-services-measurement-base-23.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/vilos/.gradle/caches/transforms-4/fab62d5f86ddc6bb030bf6512d4ce45a/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/vilos/.gradle/caches/transforms-4/fab62d5f86ddc6bb030bf6512d4ce45a/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/vilos/.gradle/caches/transforms-4/48abde6707c87f4462e8eac580b9c8f9/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/vilos/.gradle/caches/transforms-4/48abde6707c87f4462e8eac580b9c8f9/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/vilos/.gradle/caches/transforms-4/b3226f030f205e86370433c78e8f78c5/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/vilos/.gradle/caches/transforms-4/b3226f030f205e86370433c78e8f78c5/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vilos/.gradle/caches/transforms-4/828efd8b91409ad278b39870fd391e06/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vilos/.gradle/caches/transforms-4/828efd8b91409ad278b39870fd391e06/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/vilos/.gradle/caches/transforms-4/a13bdcc9e7a6519f6203f9b18352291d/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/vilos/.gradle/caches/transforms-4/a13bdcc9e7a6519f6203f9b18352291d/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vilos/.gradle/caches/transforms-4/b7deba34bb3e5ba3d12bdd58e36e44d5/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/vilos/.gradle/caches/transforms-4/b7deba34bb3e5ba3d12bdd58e36e44d5/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/39041ff36410c851cbbb400d6730db4b/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/39041ff36410c851cbbb400d6730db4b/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/233410f0946b1c441df1c7aa21518a40/transformed/lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/233410f0946b1c441df1c7aa21518a40/transformed/lifecycle-livedata-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/8f9be48383a842aff9b3cfa25e04bb6d/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/vilos/.gradle/caches/transforms-4/8f9be48383a842aff9b3cfa25e04bb6d/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:5:5-44
+MERGED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/vilos/.gradle/caches/transforms-4/cc9d345967de1c100119f4fdc547ff6d/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/vilos/.gradle/caches/transforms-4/cc9d345967de1c100119f4fdc547ff6d/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vilos/.gradle/caches/transforms-4/430a3ca1d5b615a5e78c5ad4be79dd92/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/vilos/.gradle/caches/transforms-4/430a3ca1d5b615a5e78c5ad4be79dd92/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vilos/.gradle/caches/transforms-4/d4855e62457866c97b5850f1f0b6fb06/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/vilos/.gradle/caches/transforms-4/d4855e62457866c97b5850f1f0b6fb06/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/vilos/.gradle/caches/transforms-4/8da5468b66468fce29c94cb56a2627ee/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/vilos/.gradle/caches/transforms-4/8da5468b66468fce29c94cb56a2627ee/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.shimmer:shimmer:0.5.0] /Users/vilos/.gradle/caches/transforms-4/da2989b026e86381ade3b14e8560ca14/transformed/shimmer-0.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.shimmer:shimmer:0.5.0] /Users/vilos/.gradle/caches/transforms-4/da2989b026e86381ade3b14e8560ca14/transformed/shimmer-0.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vilos/.gradle/caches/transforms-4/c4bca3304d4ccdbbc0b3ed8fce5fe4ed/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/vilos/.gradle/caches/transforms-4/c4bca3304d4ccdbbc0b3ed8fce5fe4ed/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vilos/.gradle/caches/transforms-4/1a2e740eab9db0ffb8ec1158116112a8/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/vilos/.gradle/caches/transforms-4/1a2e740eab9db0ffb8ec1158116112a8/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vilos/.gradle/caches/transforms-4/346a5842928a62fe1a7c9b3025bfd5f2/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/vilos/.gradle/caches/transforms-4/346a5842928a62fe1a7c9b3025bfd5f2/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vilos/.gradle/caches/transforms-4/f4aebb1ce1ddaebaace2571b5fdeebdf/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/vilos/.gradle/caches/transforms-4/f4aebb1ce1ddaebaace2571b5fdeebdf/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] /Users/vilos/.gradle/caches/transforms-4/209bc7bbed1732194f6aeca8912b480d/transformed/gifdecoder-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] /Users/vilos/.gradle/caches/transforms-4/209bc7bbed1732194f6aeca8912b480d/transformed/gifdecoder-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/vilos/.gradle/caches/transforms-4/bf11e3db6bd57330df4ea7543ce14ccd/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/vilos/.gradle/caches/transforms-4/bf11e3db6bd57330df4ea7543ce14ccd/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vilos/.gradle/caches/transforms-4/1943a19006d8057b26f56459ee4f402c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vilos/.gradle/caches/transforms-4/1943a19006d8057b26f56459ee4f402c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vilos/.gradle/caches/transforms-4/146d799222ad7b6c989aa1e2cfd1d9c8/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/vilos/.gradle/caches/transforms-4/146d799222ad7b6c989aa1e2cfd1d9c8/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vilos/.gradle/caches/transforms-4/b16bc506d696eb9f9458439e88acfaee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vilos/.gradle/caches/transforms-4/b16bc506d696eb9f9458439e88acfaee/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vilos/.gradle/caches/transforms-4/1136316001939fa639bf0bf2eb720065/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/vilos/.gradle/caches/transforms-4/1136316001939fa639bf0bf2eb720065/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] /Users/vilos/.gradle/caches/transforms-4/a6a9b1174bbf8de6f887934bda6cec41/transformed/firebase-components-19.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] /Users/vilos/.gradle/caches/transforms-4/a6a9b1174bbf8de6f887934bda6cec41/transformed/firebase-components-19.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /Users/vilos/.gradle/caches/transforms-4/cfa87666af61301b820b98db136230d9/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /Users/vilos/.gradle/caches/transforms-4/cfa87666af61301b820b98db136230d9/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /Users/vilos/.gradle/caches/transforms-4/e307a4d8d1f66cc528e277409461f35a/transformed/transport-api-3.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /Users/vilos/.gradle/caches/transforms-4/e307a4d8d1f66cc528e277409461f35a/transformed/transport-api-3.1.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vilos/.gradle/caches/transforms-4/2ff5ee78485cc79d51aa2842e7e6cd5a/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/vilos/.gradle/caches/transforms-4/2ff5ee78485cc79d51aa2842e7e6cd5a/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/vilos/.gradle/caches/transforms-4/130780309480dd3db9db5f6c7d06de0e/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/vilos/.gradle/caches/transforms-4/130780309480dd3db9db5f6c7d06de0e/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] /Users/vilos/.gradle/caches/transforms-4/661eab06b6ee0f44b0f5caf191ba8ca4/transformed/grpc-android-1.62.2/AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] /Users/vilos/.gradle/caches/transforms-4/661eab06b6ee0f44b0f5caf191ba8ca4/transformed/grpc-android-1.62.2/AndroidManifest.xml:5:5-44
+MERGED from [de.hdodenhof:circleimageview:3.1.0] /Users/vilos/.gradle/caches/transforms-4/ae1949720e3894346f2268bebf492cdb/transformed/circleimageview-3.1.0/AndroidManifest.xml:5:5-7:41
+MERGED from [de.hdodenhof:circleimageview:3.1.0] /Users/vilos/.gradle/caches/transforms-4/ae1949720e3894346f2268bebf492cdb/transformed/circleimageview-3.1.0/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] /Users/vilos/.gradle/caches/transforms-4/c4887f968ea097382373f7644bfe32f4/transformed/protolite-well-known-types-18.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] /Users/vilos/.gradle/caches/transforms-4/c4887f968ea097382373f7644bfe32f4/transformed/protolite-well-known-types-18.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.android.support:exifinterface:27.1.0] /Users/vilos/.gradle/caches/transforms-4/cdb8a6662a583d3c5333ab046fc278c9/transformed/exifinterface-27.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:exifinterface:27.1.0] /Users/vilos/.gradle/caches/transforms-4/cdb8a6662a583d3c5333ab046fc278c9/transformed/exifinterface-27.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/vilos/Documents/minprojet/app/src/main/AndroidManifest.xml
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:54:9-63:19
+MERGED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:54:9-63:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:30:9-36:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:30:9-36:19
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:27:9-36:19
+MERGED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:27:9-36:19
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:22:9-28:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:22:9-28:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.1.0] /Users/vilos/.gradle/caches/transforms-4/0b7e6cf40d845e5fcce29b9f2147af46/transformed/firebase-auth-24.1.0/AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.3.0] /Users/vilos/.gradle/caches/transforms-4/71390d74f13185d3029355561f9fd372/transformed/firebase-firestore-26.3.0/AndroidManifest.xml:21:17-111
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:9:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:9:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:24:22-65
+uses-permission#com.google.android.c2dm.permission.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:26:5-82
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:11:5-82
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] /Users/vilos/.gradle/caches/transforms-4/a03cd6fcdf6bb1c22fa0a5f8ef6ba15b/transformed/play-services-cloud-messaging-17.2.0/AndroidManifest.xml:11:5-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:26:22-79
+receiver#com.google.firebase.iid.FirebaseInstanceIdReceiver
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:29:9-40:20
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:31:13-36
+	android:permission
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:32:13-73
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:30:13-78
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:33:13-35:29
+action#com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:34:17-81
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:34:25-78
+meta-data#com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:37:13-39:40
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:39:17-37
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:38:17-92
+service#com.google.firebase.messaging.FirebaseMessagingService
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:46:9-53:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:49:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:48:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:47:13-82
+meta-data#com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:57:13-59:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:59:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:58:17-122
+meta-data#com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar
+ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:60:13-62:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:62:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.2] /Users/vilos/.gradle/caches/transforms-4/15a4b622d5f7e62dd73032d513ab7923/transformed/firebase-messaging-25.0.2/AndroidManifest.xml:61:17-119
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:30:13-85
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:35:9-38:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:36:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:39:9-43:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:42:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:43:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.2.0] /Users/vilos/.gradle/caches/transforms-4/5af3fead076f29a89bd33a9379335dee/transformed/play-services-measurement-23.2.0/AndroidManifest.xml:40:13-87
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.2.0] /Users/vilos/.gradle/caches/transforms-4/fbd36d28df9f2145f899520af8759076/transformed/play-services-measurement-impl-23.2.0/AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/vilos/.gradle/caches/transforms-4/8b8fa72503516bf3d41ee323a3019aa7/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/vilos/.gradle/caches/transforms-4/8b8fa72503516bf3d41ee323a3019aa7/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:25:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:26:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:27:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:27:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:26:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:27:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:28:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/dfaac07c0e508093aa779442ac82b14e/transformed/play-services-measurement-sdk-api-23.2.0/AndroidManifest.xml:28:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:27:22-79
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:33:13-35:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:35:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.2.0] /Users/vilos/.gradle/caches/transforms-4/6f0159be8e543f3f309c5e1188a1546a/transformed/play-services-measurement-api-23.2.0/AndroidManifest.xml:34:17-139
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/vilos/.gradle/caches/transforms-4/c90991b9b731eec6a52008223c8bf2ca/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/vilos/.gradle/caches/transforms-4/6ee9f1d7bb762364d335a6e1890ed2d7/transformed/play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/vilos/.gradle/caches/transforms-4/94fe1c9b6f3f60ede6e58d9e4beb611b/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:22-95
+meta-data#com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar
+ADDED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:30:13-32:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:32:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:31:17-118
+meta-data#com.google.firebase.components:com.google.firebase.storage.StorageRegistrar
+ADDED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:33:13-35:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:35:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:22.0.1] /Users/vilos/.gradle/caches/transforms-4/d46d30ada371e1fae63ccd4fedae8c58/transformed/firebase-storage-22.0.1/AndroidManifest.xml:34:17-107
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar
+ADDED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:15:13-17:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:17:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:16:17-130
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:19.1.0] /Users/vilos/.gradle/caches/transforms-4/e7d627b0eae80bb65630212e93fa2fe1/transformed/firebase-installations-19.1.0/AndroidManifest.xml:19:17-127
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] /Users/vilos/.gradle/caches/transforms-4/b8c1343f50767717be0c4736d75a1c2f/transformed/firebase-common-22.0.1/AndroidManifest.xml:36:17-109
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:26:17-120
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:28:13-30:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:30:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:19.1.0] /Users/vilos/.gradle/caches/transforms-4/4f8a94fa69b890470551585ed9f9fe44/transformed/firebase-appcheck-19.1.0/AndroidManifest.xml:29:17-117
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] /Users/vilos/.gradle/caches/transforms-4/9d0c5359142674118efcc7884f7b5efa/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:19-85
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vilos/.gradle/caches/transforms-4/1943a19006d8057b26f56459ee4f402c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/vilos/.gradle/caches/transforms-4/1943a19006d8057b26f56459ee4f402c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/vilos/.gradle/caches/transforms-4/30188739ead47940c97b63916e2d9dad/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/26e89e6e06e29693fd3792846b350ee3/transformed/ads-adservices-1.1.0-beta11/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/26e89e6e06e29693fd3792846b350ee3/transformed/ads-adservices-1.1.0-beta11/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] /Users/vilos/.gradle/caches/transforms-4/26e89e6e06e29693fd3792846b350ee3/transformed/ads-adservices-1.1.0-beta11/AndroidManifest.xml:24:13-50
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/vilos/.gradle/caches/transforms-4/44b63f3f6ffeb37e15c2226b402061b0/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+permission#com.shopease.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+uses-permission#com.shopease.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/vilos/.gradle/caches/transforms-4/62d3e44c49d9a6aa7b2071312fdcb786/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/vilos/.gradle/caches/transforms-4/d4a511d783fedc51b1afce84132ee298/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/vilos/.gradle/caches/transforms-4/482f7299c4f6cf0fcf19f5c3a176892f/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/vilos/.gradle/caches/transforms-4/fab62d5f86ddc6bb030bf6512d4ce45a/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/vilos/.gradle/caches/transforms-4/fab62d5f86ddc6bb030bf6512d4ce45a/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/vilos/.gradle/caches/transforms-4/fab62d5f86ddc6bb030bf6512d4ce45a/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+provider#com.squareup.picasso.PicassoProvider
+ADDED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:8:9-11:40
+	android:authorities
+		ADDED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:10:13-72
+	android:exported
+		ADDED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:11:13-37
+	android:name
+		ADDED from [com.squareup.picasso:picasso:2.71828] /Users/vilos/.gradle/caches/transforms-4/371eebe6e2af1c34bb24010e5b58e425/transformed/picasso-2.71828/AndroidManifest.xml:9:13-64
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/vilos/.gradle/caches/transforms-4/191f48c64c9ff4ce35966363866be952/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+meta-data#com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar
+ADDED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-datatransport:18.2.0] /Users/vilos/.gradle/caches/transforms-4/6c2c5d1a7fdba7eef25c1540c76b6e5d/transformed/firebase-datatransport-18.2.0/AndroidManifest.xml:26:17-115
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:28:9-34:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:29:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:31:13-33:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:33:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/vilos/.gradle/caches/transforms-4/f6bc2de22e9544cf8d78c47f64b35fd6/transformed/transport-backend-cct-3.1.9/AndroidManifest.xml:32:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] /Users/vilos/.gradle/caches/transforms-4/764f00766b65a610154cb6d261f08265/transformed/transport-runtime-3.1.9/AndroidManifest.xml:33:13-132
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/vilos/.gradle/caches/transforms-4/c4a4ca1e437b952633366fcf8dd58399/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93

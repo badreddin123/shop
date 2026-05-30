@@ -1,0 +1,238 @@
+[
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_item_checkout.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/item_checkout.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_favorites.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_favorites.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_bg_splash_gradient.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/bg_splash_gradient.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_about.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_product_list.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_product_list.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/raw_success_animation.json.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/raw/success_animation.json"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_nav_header.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/nav_header.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/anim_slide_out_left.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/anim_fade_out.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/anim/fade_out.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/anim_scale_in.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/anim/scale_in.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_item_cart.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/item_cart.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/font_poppins_medium.ttf.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/font/poppins_medium.ttf"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_orders.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_orders.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/raw_shopping_animation.json.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/raw/shopping_animation.json"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/xml_backup_rules.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_ic_heart.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/ic_heart.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_ic_star.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_item_order.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/item_order.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/anim_slide_in_left.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_item_category.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/item_category.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_product_detail.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_product_detail.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_order_success.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_order_success.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_ic_store.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/ic_store.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/font_poppins_bold.ttf.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/font/poppins_bold.ttf"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_activity_main.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_item_product.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/item_product.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/navigation_nav_graph.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_bg_card.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/font_poppins_semibold.ttf.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/font/poppins_semibold.ttf"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_splash.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_bg_input.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_item_product_grid.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/item_product_grid.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_bg_button_secondary.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/bg_button_secondary.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/anim_fade_in.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/anim/fade_in.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_bg_circle.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/bg_circle.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_search.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_register.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.shopease.app-debug-82:/layout_fragment_product_detail.xml.flat",
+        "source": "com.shopease.app-main-84:/layout/fragment_product_detail.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_home.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_bg_gradient.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_order_detail.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_order_detail.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_checkout.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_checkout.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/menu_drawer_menu.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/menu/drawer_menu.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_profile.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/anim_slide_in_right.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_item_order_product.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/item_order_product.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/anim_slide_out_right.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_login.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_ic_bag.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/ic_bag.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/font_poppins_regular.ttf.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/font/poppins_regular.ttf"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/anim_bounce.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/anim/bounce.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/layout_fragment_cart.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/layout/fragment_cart.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/menu_bottom_nav_menu.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_ic_cart_badge.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/ic_cart_badge.xml"
+    },
+    {
+        "merged": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-debug-82:/drawable_bg_button.xml.flat",
+        "source": "/Users/vilos/.gradle/daemon/8.7/com.shopease.app-main-84:/drawable/bg_button.xml"
+    }
+]
